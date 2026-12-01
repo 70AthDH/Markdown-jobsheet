@@ -51,7 +51,7 @@ life and everyday situations.
 
   
 
-```  java
+```java
 
 import java.util.Arrays;
 

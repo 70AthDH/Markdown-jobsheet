@@ -18,4 +18,4 @@ The jobsheets follow the weekly course schedule.
 
 Each jobsheet is a plain `.md` file. You can read them directly on GitHub or open the folder as a vault in Obsidian.
 
-Please use these for reference only
+Please use these for reference only.
