@@ -92,9 +92,8 @@
 
  4. Add the following code after Step 4. Explain the purpose of `audience.length` and `audience[0].length`!
 
-  
-
-    System.out.println(audience.length);
+  ```java
+    System.out.println(audience.length);
 
     System.out.println(audience\[0\].length);
 
@@ -105,6 +104,9 @@
     System.out.println(audience\[3\].length);
 
   
+  ```
+
+
 
  5. Do `audience[0].length`, `audience[1].length`, `audience[2].length`, and `audience[3].length` have the same value? Why?
 
@@ -113,32 +115,27 @@
  6. Modify the code in Question 4 to display the length of every row using a `for` loop. Compile, run, and observe the result.
 
   
-
-    System.out.println(audience.length);
-
-  
-
+```java
+	System.out.println(audience.length);
     for (int i = 0; i < audience.length; i++) {
-
     System.out.println("Length of row " + (i + 1) + ": " + audience\[i\].length);
-
     }
 
+```
+    
   
 
  7. Modify the code in Question 5 to display the length of every row using a `foreach` loop. Compile, run, and observe the result.
 
   
-
+```java
     System.out.println(audience.length);
-
-  
-
     for (String\[\] rowAudience : audience) {
-
     System.out.println("Row length: " + rowAudience.length);
 
     }
+```
+
 
   
 
@@ -146,16 +143,14 @@
 
   
 
+```java
+
     System.out.println("Audience in row 3: ");
-
-  
-
     for (int i = 0; i < audience\[2\].length; i++) {
-
     System.out.println(audience\[2\]\[i\]);
 
     }
-
+```
   
 
  9. Modify the code in Question 8 to use a `foreach` loop. Compile, run, and observe the result.
