@@ -70,12 +70,6 @@ public class exp1 {
    - Recursion call: `return (n * faktorialRecursive(n - 1));`. It reduces `n` by 1 on each call, moving toward the base case.
 2. Results (traced from the code):
 
-   | n | Recursive | Iterative |
-   |-|-|-|
-   | 0 | 1 | 1 |
-   | 1 | 1 | 1 |
-   | 5 | 120 | 120 |
-
 | n   | Recursive | iterative |
 | --- | --------- | --------- |
 | 0   | 1         | 1         |
