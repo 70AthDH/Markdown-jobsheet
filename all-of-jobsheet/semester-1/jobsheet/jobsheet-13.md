@@ -310,10 +310,9 @@ public class cinema02 {
   
 
  7. Modified with a `foreach` loop iterating over `String[] rowAudience : audience` to print `rowAudience.length`:
-
   
-
-    ```java
+  
+```java
 
      System.out.println(audience.length);
 
@@ -322,8 +321,7 @@ public class cinema02 {
          System.out.println("Row length: " + rowAudience.length);
 
      }
-
-    ```
+```
 
   
 
@@ -331,7 +329,7 @@ public class cinema02 {
 
   
 
-    ```java
+```java
 
      System.out.println("Audience in row 3: ");
 
@@ -341,7 +339,7 @@ public class cinema02 {
 
      }
 
-    ```
+```
 
   
 
