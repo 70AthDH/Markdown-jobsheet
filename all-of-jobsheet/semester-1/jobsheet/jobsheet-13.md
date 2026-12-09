@@ -156,10 +156,8 @@
  9. Modify the code in Question 8 to use a `foreach` loop. Compile, run, and observe the result.
 
   
-
+```java
     System.out.println("Audience in row 3: ");
-
-  
 
     for (String name : audience\[2\]) {
 
@@ -167,17 +165,21 @@
 
     }
 
+```
+
   
 
 10. Modify the code in Question 9 to display the audience of every row. Use `String.join()`, compile, run, and observe the result.
 
-  
-
-    for (int i = 0; i < audience.length; i++) {
+  ```java
+      for (int i = 0; i < audience.length; i++) {
 
     System.out.println("Audience in row " + (i + 1) + ": " + String.join(", ", audience\[i\]));
 
     }
+  ```
+
+
 
   
 
