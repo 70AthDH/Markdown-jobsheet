@@ -1251,4 +1251,3 @@ public class numbersarray02 {
 
   
 
-1. 
