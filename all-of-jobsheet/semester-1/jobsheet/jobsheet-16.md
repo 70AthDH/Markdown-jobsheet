@@ -372,3 +372,144 @@ public class exp3 {
     }
 }
 ```
+
+## Assignment
+
+### task 1
+
+```java
+import java.util.Scanner;
+
+  
+
+public class task1 {
+
+    static int sumRecursive(int n, int term) {
+
+        if (n == 1) {
+
+            System.out.print(term);
+
+            return term;
+
+        } else {
+
+            System.out.print(term + " + ");
+
+            return term + sumRecursive(n - 1, term + 2);
+
+        }
+
+    }
+
+  
+
+    static int sumIterative(int n, int start) {
+
+        int sum = 0;
+
+        int term = start;
+
+        for (int i = 1; i <= n; i++) {
+
+            System.out.print(term);
+
+            if (i < n) {
+
+                System.out.print(" + ");
+
+            }
+
+            sum += term;
+
+            term += 2;
+
+        }
+
+        return sum;
+
+    }
+
+  
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+  
+
+        System.out.print("Enter attendance number: ");
+
+        int attendance = sc.nextInt();
+
+        int start = (attendance % 2 == 1) ? 1 : 2;
+
+  
+
+        int n;
+
+        do {
+
+            System.out.print("Enter N: ");
+
+            n = sc.nextInt();
+
+        } while (n < 1);
+
+  
+
+        System.out.println("Recursive:");
+
+        int resultRec = sumRecursive(n, start);
+
+        System.out.println(" = " + resultRec);
+
+  
+
+        System.out.println("Iterative:");
+
+        int resultIter = sumIterative(n, start);
+
+        System.out.println(" = " + resultIter);
+
+    }
+
+}
+```
+
+### task 2
+
+```java
+import java.util.Scanner;
+
+public class task2 {
+    static double discountRecursive(double price, int stage, int total) {
+        if (stage > total) {
+            return price;
+        } else {
+            double newPrice = price * 0.9;
+            System.out.printf("Price after discount stage %d: Rp%.2f%n", stage, newPrice);
+            return discountRecursive(newPrice, stage + 1, total);
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter the initial price: ");
+        double price = sc.nextDouble();
+        System.out.print("Enter the number of discount stages: ");
+        int stages = sc.nextInt();
+
+        double finalPrice = discountRecursive(price, 1, stages);
+        System.out.printf("Final price: Rp%.2f%n", finalPrice);
+    }
+}
+```
+
+---
+## repo
+
+[repo](https://github.com/70AthDH/jobsheet-16-recursive-function)
+
+
