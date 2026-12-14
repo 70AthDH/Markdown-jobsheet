@@ -1249,5 +1249,47 @@ public class numbersarray02 {
 
 #### Task
 
-  
+```java
+import java.util.Scanner;
 
+public class Survey {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[][] data = new int[10][6];
+
+        // a. Store survey results
+        for (int i = 0; i < 10; i++) {
+            System.out.println("Respondent " + (i + 1));
+            for (int j = 0; j < 6; j++) {
+                do {
+                    System.out.print("  Question " + (j + 1) + " (1-5): ");
+                    data[i][j] = sc.nextInt();
+                } while (data[i][j] < 1 || data[i][j] > 5);
+            }
+        }
+
+        // b. Average per respondent
+        double total = 0;
+        for (int i = 0; i < 10; i++) {
+            int sum = 0;
+            for (int j = 0; j < 6; j++) sum += data[i][j];
+            total += sum;
+            System.out.printf("Respondent %d average: %.2f%n", i + 1, sum / 6.0);
+        }
+
+        // c. Average per question
+        for (int j = 0; j < 6; j++) {
+            int sum = 0;
+            for (int i = 0; i < 10; i++) sum += data[i][j];
+            System.out.printf("Question %d average: %.2f%n", j + 1, sum / 10.0);
+        }
+
+        // d. Overall average
+        System.out.printf("Overall average: %.2f%n", total / 60.0);
+    }
+}
+```
+
+## Repo
+
+[repo](https://github.com/70AthDH/jobsheet-10-array2d)
